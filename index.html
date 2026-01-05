@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latika's Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Latika Tanwar</h1>
+    <p>B.Tech CSE (AI) Student | Aspiring Developer</p>
+    <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+  </header>
+    <!-- Navigation -->
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Contact Section -->
+     <nav>
+    <a href="resume.html">Resume</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Resume -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>Download my resume <a href="resume.html" target="_blank">here</a>.</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>ShadowFox</h3>
+        <p>GitHub-linked project showcasing DSA and C++ work.</p>
+        <a href="https://github.com/latikatanwar29-svg/ShadowFox">View on GitHub</a>
+      </div>
+    <div class="project">
+        <h3>WebDev Portfolio</h3>
+        <p>Responsive portfolio built with HTML, CSS, and JS.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">C++</div>
+      <div class="skill">Python</div>
+      <div class="skill">HTML & CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Git/GitHub</div>
+      <div class="skill">Cybersecurity Basics</div>
+    </div>
+  </section>
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <form onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <textarea id="message" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+ <script src="index.js"></script>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="Portfolio of Latika Tanwar - B.Tech CSE (AI Specialization)">
+<meta name="author" content="Latika Tanwar">
+
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Latika Tanwar</p>
+  </footer>
+</body>
+</html>
